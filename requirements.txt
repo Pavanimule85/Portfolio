@@ -1,0 +1,20 @@
+# Yubi High-Precision Bond Pricing Engine - Pinned Dependencies
+# Auto-generated for deterministic builds (pinned versions as of 2024)
+
+# Core scientific computing
+numpy==1.26.4
+scipy==1.12.0
+
+# Web API framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Data validation
+pydantic==2.6.3
+
+# Testing framework
+pytest==8.1.1
+pytest-cov==4.1.0
+
+# PDF extraction (for documentation)
+pdfplumber==0.10.3
